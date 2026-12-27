@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101522">
+  <meta name="description" content="DNF 韩服手游拍卖行价格监控面板">
+  <title>DNF Mobile Market</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="./"><span class="brand-mark">D</span><span>DNF <b>MARKET</b><small>KOREA MOBILE</small></span></a>
+      <div class="top-meta"><span class="live-dot"></span> 数据源待接入 <span class="divider"></span> 目标刷新 60 秒</div>
+    </header>
+    <main>
+      <section class="intro">
+        <div><p class="eyebrow">AUCTION HOUSE MONITOR</p><h1>韩服手游拍卖行</h1><p class="sub">全商品价格追踪 · 历史走势 · 市场异动提醒</p></div>
+        <div class="status-card"><span class="status-icon">!</span><div><b>尚未连接真实行情数据</b><p>当前不会显示模拟价格。接入可用数据源后自动开始采集。</p></div></div>
+      </section>
+      <section class="stats">
+        <article class="stat"><span>监控商品</span><strong>—</strong><small>等待商品目录</small></article>
+        <article class="stat"><span>最近采集</span><strong>—</strong><small>尚无采集记录</small></article>
+        <article class="stat"><span>价格异动</span><strong>—</strong><small>需要历史数据</small></article>
+        <article class="stat"><span>采集频率</span><strong>60<span class="unit">秒</span></strong><small>目标频率，受接口限制</small></article>
+      </section>
+      <section class="panel">
+        <div class="panel-head"><div><p class="eyebrow">MARKET OVERVIEW</p><h2>商品行情</h2></div><span class="pill">数据未接入</span></div>
+        <div class="toolbar">
+          <label class="search"><span>⌕</span><input id="search" type="search" placeholder="搜索商品名称…" autocomplete="off"></label>
+          <select id="category" aria-label="商品分类"><option value="all">全部分类</option></select>
+          <button id="refresh" class="button" type="button">↻ 检查数据源</button>
+        </div>
+        <div class="table-wrap">
+          <table><thead><tr><th>商品名称</th><th>当前最低价</th><th>近 24 小时</th><th>历史趋势</th><th>数据状态</th></tr></thead>
+          <tbody id="market-body"><tr><td colspan="5" class="empty"><span class="empty-icon">◇</span><b>等待接入行情接口</b><small>数据源验证完成后，这里将展示全商品挂单与价格变化。</small></td></tr></tbody></table>
+        </div>
+        <div class="footnote">价格数据仅在获得可验证的公开数据源后展示；历史曲线从首次成功采集开始积累。</div>
+      </section>
+      <section class="bottom-grid">
+        <article class="panel mini-panel"><p class="eyebrow">COLLECTOR</p><h3>采集器状态</h3><div class="kv"><span>数据源</span><b>未验证</b></div><div class="kv"><span>自动采集</span><b>未启动</b></div><div class="kv"><span>上次成功</span><b>—</b></div></article>
+        <article class="panel mini-panel"><p class="eyebrow">ROADMAP</p><h3>开发进度</h3><div class="progress-row"><span>行情接口验证</span><b>进行中</b></div><div class="progress"><i style="width:15%"></i></div><div class="progress-row"><span>商品目录与采集</span><b>待开始</b></div><div class="progress"><i style="width:0%"></i></div><div class="progress-row"><span>历史价格与提醒</span><b>待开始</b></div><div class="progress"><i style="width:0%"></i></div></article>
+      </section>
+    </main>
+    <footer>DNF Mobile Market <span>非官方工具 · 不代表游戏运营方</span></footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
